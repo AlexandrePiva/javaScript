@@ -1,2 +1,2 @@
 # javaScript
-Curso de JavaScript do Cursoemvideo
+Curso de JavaScript do Cursoemvideo.
